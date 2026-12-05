@@ -1,4 +1,4 @@
-# finesse14
+# finesse14-discord-video-stream
 
 Experimental Discord DM and Group DM screen-share and camera streaming helpers.
 
@@ -21,14 +21,14 @@ npm install ./finesse14-0.1.0.tgz @lng2004/discord.js-selfbot-v13
 After you publish the package:
 
 ```sh
-npm install finesse14 @lng2004/discord.js-selfbot-v13
+npm install finesse14-discord-video-stream @lng2004/discord.js-selfbot-v13
 ```
 
 ## Stream an MP4 into a DM or Group DM call
 
 ```js
 import { Client } from '@lng2004/discord.js-selfbot-v13';
-import { DMStreamer } from 'finesse14';
+import { DMStreamer } from 'finesse14-discord-video-stream';
 
 const client = new Client();
 const streamer = new DMStreamer(client);
@@ -98,7 +98,7 @@ Image input loops until cancelled. H264 is the default video codec. There is no 
 ## CommonJS
 
 ```js
-const { DMStreamer } = require('finesse14');
+const { DMStreamer } = require('finesse14-discord-video-stream');
 const streamer = new DMStreamer(loggedInClient);
 ```
 

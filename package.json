@@ -1,5 +1,5 @@
 {
-  "name": "finesse14",
+  "name": "finesse14-discord-video-stream",
   "version": "0.1.0",
   "description": "Experimental Discord DM and Group DM screen sharing and camera streaming helpers",
   "license": "MIT",

@@ -1,5 +1,5 @@
 import { Client } from '@lng2004/discord.js-selfbot-v13';
-import { DMStreamer } from 'finesse14';
+import { DMStreamer } from 'finesse14-discord-video-stream';
 
 const token = process.env.DISCORD_TOKEN;
 const channelId = process.env.DISCORD_CHANNEL_ID;

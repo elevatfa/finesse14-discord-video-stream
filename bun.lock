@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "finesse14",
+      "name": "finesse14-discord-video-stream",
       "dependencies": {
         "@dank074/discord-video-stream": "7.0.0",
       },
