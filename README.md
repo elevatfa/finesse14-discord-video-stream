@@ -2,10 +2,6 @@
 
 Experimental Discord DM and Group DM screen-share and camera streaming helpers.
 
-This package **wraps `@dank074/discord-video-stream@7.0.0`**. It is not an independent replacement, is not dependency-free, and does not remove native dependencies. FFmpeg prepares video/audio; the upstream engine handles WebRTC, RTP, DAVE end-to-end encryption, transport encryption, and media pacing. No raw cryptography or account tokens are included.
-
-Discord user-account automation is not supported by Discord and can lead to account restrictions. Only use accounts and calls you are authorized to access. The protocol is unofficial and can change without notice. No badge, invisibility, anti-detection, or unrestricted account functionality is provided.
-
 ## Requirements
 
 - Node.js 22.4 or newer.
