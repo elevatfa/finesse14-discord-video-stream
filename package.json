@@ -1,0 +1,24 @@
+{
+  "name": "finesse14",
+  "version": "0.1.0",
+  "description": "Experimental Discord DM and Group DM screen sharing and camera streaming helpers",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "require": "./dist/index.cjs" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=22.4.0" },
+  "publishConfig": { "access": "public" },
+  "keywords": ["discord", "video", "dm", "group-dm", "camera", "screen-share", "ffmpeg"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --target node22",
+    "check": "tsgo --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "prepack": "npm run check && npm run test && npm run build"
+  },
+  "dependencies": { "@dank074/discord-video-stream": "7.0.0" },
+  "peerDependencies": { "@lng2004/discord.js-selfbot-v13": "^3.7.2" },
+  "devDependencies": { "@types/node": "^22.0.0", "@typescript/native-preview": "7.0.0-dev.20260707.2", "tsup": "8.5.1", "tsx": "4.23.15", "typescript": "5.9.3" }
+}
